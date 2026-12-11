@@ -1,0 +1,7 @@
+.venv/
+work/
+models/
+__pycache__/
+*.pyc
+gemlite_config.json
+oneiro.json
